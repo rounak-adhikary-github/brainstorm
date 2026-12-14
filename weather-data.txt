@@ -1,217 +1,207 @@
 # Thailand trip planner — daily weather cache
-# generated: 2026-12-13T14:28:29.285Z  (day key 2026-12-13, Asia/Kolkata)
+# generated: 2026-12-14T15:42:11.417Z  (day key 2026-12-14, Asia/Kolkata)
 # cities: Phuket (phuket), Krabi (krabi), Bangkok (bangkok)
 # sources: Open-Meteo → wttr.in → previous repo record → seasonal estimate (live records: 3/3)
-# fx: 1 INR = 0.367027 THB via open.er-api.com
+# fx: 1 INR = 0.367515 THB via open.er-api.com
 # refreshed automatically by .github/workflows/weather.yml — keep this file next to index.html
 
 # Only today is kept: the front-end deletes older days on its first load of a new day.
 {
  "v": 2,
- "day": "2026-12-13",
+ "day": "2026-12-14",
  "days": {
-  "2026-12-13": {
+  "2026-12-14": {
    "phuket": {
     "data": {
      "provider": "Open-Meteo",
-     "fetchedAt": "2026-12-13T14:28:29.242Z",
+     "fetchedAt": "2026-12-14T15:42:11.389Z",
      "current": {
       "temp": 29,
-      "feels": 34,
-      "humidity": 77,
-      "wind": 15,
-      "windDir": 85,
-      "rain": 0.03,
-      "cloud": 83,
+      "feels": 32,
+      "humidity": 70,
+      "wind": 19,
+      "windDir": 83,
+      "rain": 0,
+      "cloud": 100,
       "uv": 0,
-      "code": 51,
-      "label": "Light drizzle",
-      "icon": "🌦️"
+      "code": 3,
+      "label": "Overcast",
+      "icon": "☁️"
      },
-     "rainChance": 58,
+     "rainChance": 12,
      "hourly": [
       {
-       "t": "21:00",
-       "temp": 29,
-       "rain": 58,
-       "code": 3
-      },
-      {
        "t": "22:00",
-       "temp": 29,
-       "rain": 43,
-       "code": 51
+       "temp": 30,
+       "rain": 12,
+       "code": 3
       },
       {
        "t": "23:00",
        "temp": 29,
-       "rain": 29,
+       "rain": 9,
        "code": 3
       },
       {
        "t": "00:00",
        "temp": 29,
-       "rain": 15,
-       "code": 51
+       "rain": 5,
+       "code": 3
       },
       {
        "t": "01:00",
-       "temp": 28,
-       "rain": 6,
-       "code": 51
+       "temp": 29,
+       "rain": 2,
+       "code": 3
       },
       {
        "t": "02:00",
        "temp": 28,
-       "rain": 6,
+       "rain": 2,
        "code": 3
       },
       {
        "t": "03:00",
        "temp": 28,
-       "rain": 11,
-       "code": 51
+       "rain": 3,
+       "code": 3
       },
       {
        "t": "04:00",
        "temp": 28,
-       "rain": 16,
-       "code": 51
+       "rain": 4,
+       "code": 2
       },
       {
        "t": "05:00",
        "temp": 27,
-       "rain": 20,
-       "code": 3
+       "rain": 6,
+       "code": 0
       },
       {
        "t": "06:00",
        "temp": 27,
-       "rain": 23,
-       "code": 51
+       "rain": 7,
+       "code": 0
       },
       {
        "t": "07:00",
        "temp": 27,
-       "rain": 24,
-       "code": 51
+       "rain": 8,
+       "code": 1
       },
       {
        "t": "08:00",
-       "temp": 28,
-       "rain": 20,
-       "code": 51
+       "temp": 29,
+       "rain": 6,
+       "code": 1
       },
       {
        "t": "09:00",
-       "temp": 29,
-       "rain": 14,
-       "code": 51
+       "temp": 30,
+       "rain": 3,
+       "code": 1
       },
       {
        "t": "10:00",
-       "temp": 30,
-       "rain": 12,
-       "code": 51
+       "temp": 31,
+       "rain": 2,
+       "code": 3
       },
       {
        "t": "11:00",
-       "temp": 30,
-       "rain": 16,
-       "code": 51
+       "temp": 31,
+       "rain": 5,
+       "code": 3
       },
       {
        "t": "12:00",
-       "temp": 31,
-       "rain": 23,
-       "code": 51
+       "temp": 32,
+       "rain": 10,
+       "code": 3
       },
       {
        "t": "13:00",
-       "temp": 31,
-       "rain": 31,
+       "temp": 32,
+       "rain": 18,
        "code": 51
       },
       {
        "t": "14:00",
-       "temp": 31,
-       "rain": 40,
-       "code": 0
+       "temp": 32,
+       "rain": 32,
+       "code": 3
       },
       {
        "t": "15:00",
-       "temp": 32,
+       "temp": 31,
        "rain": 49,
-       "code": 1
+       "code": 2
       },
       {
        "t": "16:00",
        "temp": 31,
-       "rain": 55,
-       "code": 1
+       "rain": 63,
+       "code": 2
       },
       {
        "t": "17:00",
-       "temp": 31,
-       "rain": 54,
+       "temp": 30,
+       "rain": 72,
        "code": 51
       },
       {
        "t": "18:00",
-       "temp": 30,
-       "rain": 49,
-       "code": 0
+       "temp": 27,
+       "rain": 77,
+       "code": 53
       },
       {
        "t": "19:00",
-       "temp": 29,
-       "rain": 43,
-       "code": 1
+       "temp": 27,
+       "rain": 78,
+       "code": 3
       },
       {
        "t": "20:00",
-       "temp": 29,
-       "rain": 38,
-       "code": 51
+       "temp": 27,
+       "rain": 74,
+       "code": 2
+      },
+      {
+       "t": "21:00",
+       "temp": 27,
+       "rain": 66,
+       "code": 3
       }
      ],
      "daily": [
       {
-       "date": "2026-12-13",
+       "date": "2026-12-14",
        "max": 34,
        "min": 27,
-       "code": 51,
-       "rain": 78,
-       "uv": 7.7,
-       "sunrise": "06:30",
-       "sunset": "18:10"
-      },
-      {
-       "date": "2026-12-14",
-       "max": 32,
-       "min": 27,
-       "code": 51,
-       "rain": 55,
-       "uv": 7.7,
+       "code": 3,
+       "rain": 24,
+       "uv": 7.35,
        "sunrise": "06:30",
        "sunset": "18:11"
       },
       {
        "date": "2026-12-15",
        "max": 32,
-       "min": 26,
-       "code": 80,
-       "rain": 84,
-       "uv": 7.7,
+       "min": 27,
+       "code": 53,
+       "rain": 78,
+       "uv": 7.05,
        "sunrise": "06:31",
        "sunset": "18:11"
       },
       {
        "date": "2026-12-16",
-       "max": 31,
+       "max": 33,
        "min": 26,
        "code": 51,
-       "rain": 37,
+       "rain": 28,
        "uv": 7.7,
        "sunrise": "06:31",
        "sunset": "18:12"
@@ -221,18 +211,18 @@
        "max": 32,
        "min": 26,
        "code": 3,
-       "rain": 35,
-       "uv": 7.65,
+       "rain": 23,
+       "uv": 6.3,
        "sunrise": "06:32",
        "sunset": "18:12"
       },
       {
        "date": "2026-12-18",
        "max": 32,
-       "min": 26,
+       "min": 27,
        "code": 51,
-       "rain": 49,
-       "uv": 7.7,
+       "rain": 61,
+       "uv": 5.9,
        "sunrise": "06:32",
        "sunset": "18:12"
       },
@@ -241,47 +231,51 @@
        "max": 32,
        "min": 26,
        "code": 51,
-       "rain": 49,
-       "uv": 7.55,
+       "rain": 60,
+       "uv": 7.35,
        "sunrise": "06:33",
+       "sunset": "18:13"
+      },
+      {
+       "date": "2026-12-20",
+       "max": 32,
+       "min": 26,
+       "code": 51,
+       "rain": 50,
+       "uv": 7.45,
+       "sunrise": "06:34",
        "sunset": "18:13"
       }
      ]
     },
     "src": "live · Open-Meteo (repo file)",
-    "at": "2026-12-13T14:28:29.242Z",
-    "thb": 0.367027
+    "at": "2026-12-14T15:42:11.390Z",
+    "thb": 0.367515
    },
    "krabi": {
     "data": {
      "provider": "Open-Meteo",
-     "fetchedAt": "2026-12-13T14:28:29.264Z",
+     "fetchedAt": "2026-12-14T15:42:11.404Z",
      "current": {
-      "temp": 28,
-      "feels": 32,
+      "temp": 27,
+      "feels": 31,
       "humidity": 80,
-      "wind": 12,
-      "windDir": 86,
+      "wind": 10,
+      "windDir": 75,
       "rain": 0,
-      "cloud": 62,
+      "cloud": 100,
       "uv": 0,
-      "code": 2,
-      "label": "Partly cloudy",
-      "icon": "⛅"
+      "code": 3,
+      "label": "Overcast",
+      "icon": "☁️"
      },
-     "rainChance": 4,
+     "rainChance": 0,
      "hourly": [
-      {
-       "t": "21:00",
-       "temp": 28,
-       "rain": 2,
-       "code": 2
-      },
       {
        "t": "22:00",
        "temp": 27,
        "rain": 0,
-       "code": 2
+       "code": 3
       },
       {
        "t": "23:00",
@@ -291,7 +285,7 @@
       },
       {
        "t": "00:00",
-       "temp": 27,
+       "temp": 26,
        "rain": 0,
        "code": 3
       },
@@ -309,7 +303,7 @@
       },
       {
        "t": "03:00",
-       "temp": 25,
+       "temp": 26,
        "rain": 0,
        "code": 3
       },
@@ -322,32 +316,32 @@
       {
        "t": "05:00",
        "temp": 25,
-       "rain": 1,
+       "rain": 0,
        "code": 3
       },
       {
        "t": "06:00",
        "temp": 25,
-       "rain": 3,
+       "rain": 0,
        "code": 3
       },
       {
        "t": "07:00",
        "temp": 25,
-       "rain": 4,
-       "code": 3
+       "rain": 0,
+       "code": 2
       },
       {
        "t": "08:00",
        "temp": 27,
-       "rain": 3,
-       "code": 3
+       "rain": 0,
+       "code": 2
       },
       {
        "t": "09:00",
        "temp": 29,
-       "rain": 1,
-       "code": 3
+       "rain": 0,
+       "code": 2
       },
       {
        "t": "10:00",
@@ -357,102 +351,98 @@
       },
       {
        "t": "11:00",
-       "temp": 31,
-       "rain": 8,
-       "code": 3
+       "temp": 29,
+       "rain": 11,
+       "code": 53
       },
       {
        "t": "12:00",
-       "temp": 32,
-       "rain": 16,
-       "code": 3
+       "temp": 31,
+       "rain": 24,
+       "code": 51
       },
       {
        "t": "13:00",
        "temp": 32,
-       "rain": 25,
+       "rain": 37,
        "code": 51
       },
       {
        "t": "14:00",
-       "temp": 33,
-       "rain": 35,
-       "code": 2
+       "temp": 31,
+       "rain": 53,
+       "code": 51
       },
       {
        "t": "15:00",
-       "temp": 32,
-       "rain": 45,
-       "code": 0
+       "temp": 31,
+       "rain": 69,
+       "code": 51
       },
       {
        "t": "16:00",
-       "temp": 32,
-       "rain": 49,
-       "code": 1
+       "temp": 30,
+       "rain": 75,
+       "code": 51
       },
       {
        "t": "17:00",
-       "temp": 31,
-       "rain": 42,
-       "code": 0
+       "temp": 29,
+       "rain": 63,
+       "code": 51
       },
       {
        "t": "18:00",
-       "temp": 29,
-       "rain": 29,
-       "code": 1
+       "temp": 28,
+       "rain": 40,
+       "code": 51
       },
       {
        "t": "19:00",
-       "temp": 28,
-       "rain": 18,
-       "code": 0
+       "temp": 27,
+       "rain": 22,
+       "code": 3
       },
       {
        "t": "20:00",
-       "temp": 28,
-       "rain": 10,
-       "code": 0
+       "temp": 27,
+       "rain": 14,
+       "code": 3
+      },
+      {
+       "t": "21:00",
+       "temp": 26,
+       "rain": 9,
+       "code": 3
       }
      ],
      "daily": [
       {
-       "date": "2026-12-13",
-       "max": 33,
-       "min": 25,
-       "code": 53,
-       "rain": 88,
-       "uv": 7.45,
-       "sunrise": "06:28",
-       "sunset": "18:08"
-      },
-      {
        "date": "2026-12-14",
-       "max": 33,
+       "max": 34,
        "min": 25,
-       "code": 51,
-       "rain": 49,
-       "uv": 7.1,
+       "code": 3,
+       "rain": 19,
+       "uv": 7.2,
        "sunrise": "06:28",
        "sunset": "18:08"
       },
       {
        "date": "2026-12-15",
        "max": 32,
-       "min": 24,
-       "code": 95,
-       "rain": 84,
-       "uv": 7.25,
+       "min": 25,
+       "code": 53,
+       "rain": 75,
+       "uv": 7.15,
        "sunrise": "06:29",
        "sunset": "18:09"
       },
       {
        "date": "2026-12-16",
-       "max": 32,
+       "max": 33,
        "min": 24,
-       "code": 53,
-       "rain": 32,
+       "code": 51,
+       "rain": 25,
        "uv": 7.65,
        "sunrise": "06:29",
        "sunset": "18:09"
@@ -462,18 +452,18 @@
        "max": 32,
        "min": 23,
        "code": 51,
-       "rain": 46,
-       "uv": 7,
+       "rain": 34,
+       "uv": 6.7,
        "sunrise": "06:30",
        "sunset": "18:10"
       },
       {
        "date": "2026-12-18",
-       "max": 32,
+       "max": 33,
        "min": 24,
        "code": 51,
-       "rain": 55,
-       "uv": 7.35,
+       "rain": 65,
+       "uv": 3.65,
        "sunrise": "06:30",
        "sunset": "18:10"
       },
@@ -482,53 +472,57 @@
        "max": 33,
        "min": 24,
        "code": 51,
-       "rain": 55,
-       "uv": 7.5,
+       "rain": 47,
+       "uv": 6.45,
        "sunrise": "06:31",
+       "sunset": "18:11"
+      },
+      {
+       "date": "2026-12-20",
+       "max": 33,
+       "min": 24,
+       "code": 51,
+       "rain": 80,
+       "uv": 5.7,
+       "sunrise": "06:32",
        "sunset": "18:11"
       }
      ]
     },
     "src": "live · Open-Meteo (repo file)",
-    "at": "2026-12-13T14:28:29.264Z",
-    "thb": 0.367027
+    "at": "2026-12-14T15:42:11.404Z",
+    "thb": 0.367515
    },
    "bangkok": {
     "data": {
      "provider": "Open-Meteo",
-     "fetchedAt": "2026-12-13T14:28:29.285Z",
+     "fetchedAt": "2026-12-14T15:42:11.417Z",
      "current": {
       "temp": 30,
-      "feels": 37,
-      "humidity": 74,
-      "wind": 2,
-      "windDir": 6,
+      "feels": 35,
+      "humidity": 75,
+      "wind": 6,
+      "windDir": 171,
       "rain": 0,
-      "cloud": 32,
+      "cloud": 55,
       "uv": 0,
-      "code": 1,
-      "label": "Mainly clear",
-      "icon": "🌤️"
+      "code": 2,
+      "label": "Partly cloudy",
+      "icon": "⛅"
      },
-     "rainChance": 4,
+     "rainChance": 22,
      "hourly": [
-      {
-       "t": "21:00",
-       "temp": 30,
-       "rain": 4,
-       "code": 1
-      },
       {
        "t": "22:00",
        "temp": 30,
        "rain": 0,
-       "code": 0
+       "code": 2
       },
       {
        "t": "23:00",
        "temp": 29,
        "rain": 0,
-       "code": 0
+       "code": 1
       },
       {
        "t": "00:00",
@@ -562,129 +556,125 @@
       },
       {
        "t": "05:00",
-       "temp": 27,
-       "rain": 0,
-       "code": 0
+       "temp": 28,
+       "rain": 2,
+       "code": 1
       },
       {
        "t": "06:00",
-       "temp": 27,
-       "rain": 0,
+       "temp": 28,
+       "rain": 4,
        "code": 0
       },
       {
        "t": "07:00",
        "temp": 27,
-       "rain": 0,
+       "rain": 8,
        "code": 0
       },
       {
        "t": "08:00",
        "temp": 28,
-       "rain": 0,
+       "rain": 14,
        "code": 0
       },
       {
        "t": "09:00",
        "temp": 30,
-       "rain": 0,
-       "code": 0
+       "rain": 22,
+       "code": 2
       },
       {
        "t": "10:00",
        "temp": 32,
-       "rain": 0,
-       "code": 0
+       "rain": 29,
+       "code": 3
       },
       {
        "t": "11:00",
        "temp": 33,
-       "rain": 10,
-       "code": 51
+       "rain": 36,
+       "code": 1
       },
       {
        "t": "12:00",
        "temp": 34,
-       "rain": 24,
+       "rain": 43,
        "code": 51
       },
       {
        "t": "13:00",
        "temp": 34,
-       "rain": 33,
+       "rain": 47,
        "code": 51
       },
       {
        "t": "14:00",
-       "temp": 35,
-       "rain": 35,
-       "code": 3
+       "temp": 34,
+       "rain": 47,
+       "code": 51
       },
       {
        "t": "15:00",
-       "temp": 35,
-       "rain": 32,
+       "temp": 34,
+       "rain": 45,
        "code": 3
       },
       {
        "t": "16:00",
        "temp": 34,
-       "rain": 29,
+       "rain": 43,
        "code": 3
       },
       {
        "t": "17:00",
-       "temp": 34,
-       "rain": 25,
-       "code": 3
+       "temp": 31,
+       "rain": 42,
+       "code": 51
       },
       {
        "t": "18:00",
-       "temp": 32,
-       "rain": 21,
-       "code": 3
+       "temp": 31,
+       "rain": 41,
+       "code": 51
       },
       {
        "t": "19:00",
-       "temp": 32,
-       "rain": 16,
+       "temp": 31,
+       "rain": 37,
        "code": 3
       },
       {
        "t": "20:00",
-       "temp": 31,
-       "rain": 10,
+       "temp": 30,
+       "rain": 26,
+       "code": 2
+      },
+      {
+       "t": "21:00",
+       "temp": 29,
+       "rain": 11,
        "code": 3
       }
      ],
      "daily": [
       {
-       "date": "2026-12-13",
-       "max": 34,
-       "min": 26,
-       "code": 51,
-       "rain": 58,
-       "uv": 6.95,
-       "sunrise": "06:32",
-       "sunset": "17:51"
-      },
-      {
        "date": "2026-12-14",
        "max": 35,
-       "min": 27,
-       "code": 51,
-       "rain": 35,
+       "min": 28,
+       "code": 3,
+       "rain": 16,
        "uv": 6.95,
        "sunrise": "06:32",
        "sunset": "17:52"
       },
       {
        "date": "2026-12-15",
-       "max": 35,
-       "min": 26,
-       "code": 53,
-       "rain": 54,
-       "uv": 6.4,
+       "max": 34,
+       "min": 27,
+       "code": 51,
+       "rain": 47,
+       "uv": 6.1,
        "sunrise": "06:33",
        "sunset": "17:52"
       },
@@ -693,7 +683,7 @@
        "max": 35,
        "min": 27,
        "code": 51,
-       "rain": 54,
+       "rain": 20,
        "uv": 6.95,
        "sunrise": "06:33",
        "sunset": "17:53"
@@ -701,38 +691,48 @@
       {
        "date": "2026-12-17",
        "max": 35,
-       "min": 27,
+       "min": 28,
        "code": 51,
-       "rain": 35,
-       "uv": 6.95,
+       "rain": 75,
+       "uv": 6.5,
        "sunrise": "06:34",
        "sunset": "17:53"
       },
       {
        "date": "2026-12-18",
-       "max": 35,
-       "min": 26,
+       "max": 36,
+       "min": 27,
        "code": 51,
-       "rain": 24,
-       "uv": 6.95,
+       "rain": 35,
+       "uv": 6.3,
        "sunrise": "06:34",
        "sunset": "17:54"
       },
       {
        "date": "2026-12-19",
-       "max": 36,
-       "min": 27,
-       "code": 3,
-       "rain": 24,
+       "max": 35,
+       "min": 26,
+       "code": 51,
+       "rain": 53,
        "uv": 6.75,
        "sunrise": "06:35",
        "sunset": "17:54"
+      },
+      {
+       "date": "2026-12-20",
+       "max": 34,
+       "min": 27,
+       "code": 51,
+       "rain": 43,
+       "uv": 6.8,
+       "sunrise": "06:35",
+       "sunset": "17:55"
       }
      ]
     },
     "src": "live · Open-Meteo (repo file)",
-    "at": "2026-12-13T14:28:29.285Z",
-    "thb": 0.367027
+    "at": "2026-12-14T15:42:11.417Z",
+    "thb": 0.367515
    }
   }
  }
